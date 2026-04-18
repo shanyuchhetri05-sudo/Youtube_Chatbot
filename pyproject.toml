@@ -1,0 +1,36 @@
+[project]
+name = "youtube-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    # LangChain Core
+    "langchain",
+    "langchain-core",
+    # OpenAI Integration
+    "langchain-openai",
+    "openai",
+    # Anthropic Integration
+    "langchain-anthropic",
+    # Google Gemini Integration
+    "langchain-google-genai",
+    "google-generativeai",
+    # Hugging Face Integration
+    "langchain-huggingface",
+    "transformers",
+    "huggingface-hub",
+    # Environment Variables
+    "python-dotenv",
+    # ML Utilities
+    "numpy",
+    "scikit-learn",
+    "youtube-transcript-api>=1.2.4",
+    "langchain-community>=0.4.1",
+    "torch>=2.11.0",
+    "sentence-transformers>=5.4.1",
+    "langchain-chroma>=1.1.0",
+    "pytube>=15.0.0",
+    "langchain-experimental>=0.4.1",
+]
